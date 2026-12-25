@@ -65,9 +65,9 @@ extern const SignalRequest signalRequests[] = {
     {"QUELLE_IST",                 FREQ_30S,   cm_kessel},
     {"HEISSGAS_TEMP",              FREQ_1MIN,  cm_kessel},
     {"WW_HYSTERESE",               FREQ_10MIN, cm_kessel},
-    // -255 on real WPC7 (EnderBow, PR #27): {"VOLUMENSTROM_WPC7",          FREQ_30S,   cm_kessel},
-    // -255 on real WPC7 (EnderBow, PR #27): {"DRUCK_HEIZKREIS",            FREQ_30S,   cm_kessel},
-    // -255 on real WPC7 (EnderBow, PR #27): {"QUELLENDRUCK",               FREQ_30S,   cm_kessel},
+    {"VOLUMENSTROM_WPC7",          FREQ_30S,   cm_kessel},
+    {"DRUCK_HEIZKREIS",            FREQ_30S,   cm_kessel},
+    {"QUELLENDRUCK",               FREQ_30S,   cm_kessel},
     {"KUEHLEN_EINGESCHALTET",      FREQ_1MIN,  cm_kessel},
     // -255 on real WPC7 (EnderBow, PR #27): {"LEISTUNG_HEIZKREISPUMPE",    FREQ_1MIN,  cm_kessel},
     // -255 on real WPC7 (EnderBow, PR #27): {"LEISTUNG_WARMWASSERPUMPE",   FREQ_1MIN,  cm_kessel},
@@ -102,7 +102,7 @@ extern const SignalRequest signalRequests[] = {
     {"MAX_WASSERDRUCK",            FREQ_10MIN, cm_kessel},  // TTF07c: HDSENSORMAX, et_dec_val expected (row has et_default)
     {"MASCHINENDRUCK",             FREQ_30S,   cm_kessel},  // TTF07c: DRUCK_HOCHDRUCK, et_cent_val expected (row has et_default)
     // -255 on real WPC7 (EnderBow, PR #27): {"MATERIALNUMMER_HIGH",        FREQ_30S,   cm_kessel},  // TTF07c: HKISTTEMP, et_dec_val expected (row has et_default) — name mismatch too, low confidence
-    // -255 on real WPC7 (EnderBow, PR #27): {"MESSSTROM_NIEDERDRUCK",      FREQ_30S,   cm_kessel},  // TTF07c: DRUCK_NIEDERDRUCK, et_cent_val expected (row has et_default)
+    {"MESSSTROM_NIEDERDRUCK",      FREQ_30S,   cm_kessel},  // TTF07c: DRUCK_NIEDERDRUCK, et_cent_val expected (row has et_default)
 
     // Index + Type match an existing row, name differs — same underlying
     // Elster signal, just curated under a different name already.
